@@ -1,0 +1,29 @@
+#navbar{
+    display : flex;
+    align-items: center;
+    justify-content: space-around;
+    /* padding: 0 100px; */
+}
+
+#navbar #img{
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+}
+
+#navbar #img img{
+    width: 30px;
+    cursor: pointer;
+}
+
+#navbar #img p{
+    padding-bottom: 30px;
+}
+
+#navbar #title hr{
+    width: 80%;
+}
+
+#navbar #title h1{
+    padding-top: 50px
+}
